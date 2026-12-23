@@ -471,6 +471,11 @@ a{color:var(--cyan);text-decoration:none;transition:filter .3s,color .3s}
 .fm-footer-notes li::before{content:'◆';color:var(--cyan);flex-shrink:0;font-size:9px;margin-top:3px}
 a:hover{filter:drop-shadow(0 0 8px rgba(0,229,255,1)) drop-shadow(0 0 20px rgba(0,229,255,.8)) drop-shadow(0 0 40px rgba(0,229,255,.4))}
 </style>
+<style>
+.video-facade{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#020610;cursor:pointer}
+.video-facade img{width:100%;height:100%;object-fit:cover;display:block}
+.video-facade::after{content:"\25B6";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:12px 24px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px}
+</style>
 </head>
 <body>
 <!-- BANNER COMMENTED OUT — hero buttons now cover this CTA, uncomment to restore
@@ -1220,7 +1225,7 @@ a:hover{filter:drop-shadow(0 0 8px rgba(0,229,255,1)) drop-shadow(0 0 20px rgba(
         <a href="https://api.starnet.oasisomniverse.one/swagger" class="doc-link" target="_blank" rel="noopener">STARNET API →</a>
       </div>
     </div>
-    <img src="img/STARNET.PNG" alt="STARNET — OASIS Omniverse App & Asset Store" loading="lazy" class="zoomable" onclick="openLightbox('img/STARNET.PNG')" style="height:auto;align-self:center">
+    <img src="img/STARNET.webp" alt="STARNET — OASIS Omniverse App & Asset Store" loading="lazy" class="zoomable" onclick="openLightbox('img/STARNET.PNG')" style="height:auto;align-self:center">
   </div>
 </section>
 
@@ -1394,7 +1399,7 @@ a:hover{filter:drop-shadow(0 0 8px rgba(0,229,255,1)) drop-shadow(0 0 20px rgba(
       </div>
     </div>
     <div class="infographic-card" onclick="openLightbox('img/hyperdrive.png')">
-      <img src="img/hyperdrive.png" alt="The OASIS Hyperdrive" loading="lazy">
+      <img src="img/hyperdrive.webp" alt="The OASIS Hyperdrive" loading="lazy">
       <div class="infographic-label">
         <span class="infographic-tag">HYPERDRIVE</span>
         <span class="infographic-title">The OASIS Hyperdrive</span>
@@ -1408,14 +1413,14 @@ a:hover{filter:drop-shadow(0 0 8px rgba(0,229,255,1)) drop-shadow(0 0 20px rgba(
       </div>
     </div>
     <div class="infographic-card" onclick="openLightbox('img/STARNET.png')">
-      <img src="img/STARNET.png" alt="STARNET — Web5 App/Asset Store" loading="lazy">
+      <img src="img/STARNET.webp" alt="STARNET — Web5 App/Asset Store" loading="lazy">
       <div class="infographic-label">
         <span class="infographic-tag">STARNET</span>
         <span class="infographic-title">Web5 App &amp; Asset Store Ecosystem</span>
       </div>
     </div>
     <div class="infographic-card" onclick="openLightbox('img/smartbricks.png')">
-      <img src="img/smartbricks.png" alt="Smart Bricks" loading="lazy">
+      <img src="img/smartbricks.webp" alt="Smart Bricks" loading="lazy">
       <div class="infographic-label">
         <span class="infographic-tag">SMART BRICKS</span>
         <span class="infographic-title">Modular Intelligent Holons</span>
@@ -2529,7 +2534,7 @@ a:hover{filter:drop-shadow(0 0 8px rgba(0,229,255,1)) drop-shadow(0 0 20px rgba(
       <a href="https://github.com/NextGenSoftwareUK/OASIS/tree/master/Docs/Devs/API%20Documentation" class="feature-link" target="_blank" rel="noopener">IMPORT COLLECTIONS →</a>
     </div>
     <div class="feature-item">
-      <img src="img/star-logo.png" alt="STAR CLI/ODK" style="width:52px;height:52px;object-fit:contain;display:block;margin:0 auto 14px">
+      <img loading="lazy" src="img/star-logo.png" alt="STAR CLI/ODK" style="width:52px;height:52px;object-fit:contain;display:block;margin:0 auto 14px">
       <div class="feature-title">STAR CLI / ODK</div>
       <div class="feature-desc">Hundreds of CLI commands to beam in, publish OAPPs, generate from DNA templates and manage holons across the omniverse.</div>
       <a href="https://github.com/NextGenSoftwareUK/OASIS/releases/tag/STAR-ODK-Runtime-v4.2.0" class="feature-link" target="_blank" rel="noopener">DOWNLOAD v3.5.0 →</a>
@@ -2682,63 +2687,63 @@ weapon.MetaData[<span style="color:#00cc88">"Damage"</span>] = <span style="colo
   <p class="section-sub">Live demos, prototypes and deep-dives across OGEngine, STAR CLI, OPORTAL and Our World.</p>
   <div class="video-grid">
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/s4aCSoD84pw" title="Our World GeoNFT AR demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/s4aCSoD84pw?autoplay=1" data-title="Our World GeoNFT AR demo" aria-label="Play video: Our World GeoNFT AR demo"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/s4aCSoD84pw/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OUR WORLD</div><div class="video-title">GEOLOCATION AR + WEB 4 GEONFTS</div><div class="video-text">A live look at Our World using geolocation AR gameplay with Web4 GeoNFTs from the OASIS NFT API.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/3O4ykhDzsiE" title="OGEngine shared inventory and SSO demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/3O4ykhDzsiE?autoplay=1" data-title="OGEngine shared inventory and SSO demo" aria-label="Play video: OGEngine shared inventory and SSO demo"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/3O4ykhDzsiE/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OGENGINE DEMO 1</div><div class="video-title">ODOOM + OQUAKE SSO INVENTORY</div><div class="video-text">Shows shared inventory and avatar SSO flowing across ODOOM and OQuake through OGEngine and STAR.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ZH5u6OVPVYg?start=1" title="OGEngine cross-game quests demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/ZH5u6OVPVYg?start=1&autoplay=1" data-title="OGEngine cross-game quests demo" aria-label="Play video: OGEngine cross-game quests demo"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/ZH5u6OVPVYg/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OGENGINE DEMO 2</div><div class="video-title">WEAPONS + CROSS-GAME QUESTS</div><div class="video-text">Demonstrates shared weapons, inventory, SSO and cross-game quests between ODOOM and OQuake.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube.com/embed/DlWXW2U9SfQ?si=gjErx2uCI16DaeMl" title="STAR CLI DEMO 1 - Intro & OAPPs (PREVIEW)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube.com/embed/DlWXW2U9SfQ?si=gjErx2uCI16DaeMl&autoplay=1" data-title="STAR CLI DEMO 1 - Intro & OAPPs (PREVIEW)" aria-label="Play video: STAR CLI DEMO 1 - Intro & OAPPs (PREVIEW)"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/DlWXW2U9SfQ/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">STAR CLI DEMO 1</div><div class="video-title">INTRO &amp; OAPPs (PREVIEW)</div><div class="video-text">Introduction to STAR CLI/ODK and demos the low/no code generator for creating OAPPs.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/abqXaiVz2zs?start=1" title="STAR CLI DEMO 2 - OAPPs & NFTs (PREVIEW)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/abqXaiVz2zs?start=1&autoplay=1" data-title="STAR CLI DEMO 2 - OAPPs & NFTs (PREVIEW)" aria-label="Play video: STAR CLI DEMO 2 - OAPPs & NFTs (PREVIEW)"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/abqXaiVz2zs/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">STAR CLI DEMO 2</div><div class="video-title">OAPPs &amp; NFTs (PREVIEW)</div><div class="video-text">Continues from demo 1 with OAPP Templates and NFTs.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/hf5cT4s04BA?start=1" title="STAR CLI DEMO 3 - GeoNFTs (PREVIEW)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/hf5cT4s04BA?start=1&autoplay=1" data-title="STAR CLI DEMO 3 - GeoNFTs (PREVIEW)" aria-label="Play video: STAR CLI DEMO 3 - GeoNFTs (PREVIEW)"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/hf5cT4s04BA/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">STAR CLI DEMO 3</div><div class="video-title">GeoNFTs (PREVIEW)</div><div class="video-text">Continues from demo 2 with Geo-NFTs.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/UOggBNRH9Dk?start=1" title="OPORTAL Preview 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/UOggBNRH9Dk?start=1&autoplay=1" data-title="OPORTAL Preview 1" aria-label="Play video: OPORTAL Preview 1"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/UOggBNRH9Dk/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OPORTAL PREVIEW 1</div><div class="video-title">OPORTAL PREVIEW</div><div class="video-text">Sneak peek at what we have been working on with OPORTAL.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/Xr0HCKiSfAU?start=1" title="AI NFT Generation On OASIS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/Xr0HCKiSfAU?start=1&autoplay=1" data-title="AI NFT Generation On OASIS" aria-label="Play video: AI NFT Generation On OASIS"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/Xr0HCKiSfAU/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OPORTAL PREVIEW 2</div><div class="video-title">AI NFT GENERATION ON OASIS</div><div class="video-text">Quick demo of creating NFTs using the OASIS API NFT API and AI prompts.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/2d8deWOI7u8?start=1" title="(AI) Holonic Architecture" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/2d8deWOI7u8?start=1&autoplay=1" data-title="(AI) Holonic Architecture" aria-label="Play video: (AI) Holonic Architecture"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/2d8deWOI7u8/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OPORTAL PREVIEW 3</div><div class="video-title">(AI) HOLONIC ARCHITECTURE</div><div class="video-text">Preview of WEB 6 — the AI abstraction and aggregation layer with collective holonic shared memory between agents.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/PAZwFPGrvkc" title="OASIS API Demo Session 1 - Full" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/PAZwFPGrvkc?autoplay=1" data-title="OASIS API Demo Session 1 - Full" aria-label="Play video: OASIS API Demo Session 1 - Full"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/PAZwFPGrvkc/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OASIS API</div><div class="video-title">API DEMO SESSION 1 — FULL</div><div class="video-text">Full walkthrough of the OASIS API covering core endpoints, authentication and live request/response demos.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/UICajpltv1Y" title="Holochain Interview Part 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/UICajpltv1Y?autoplay=1" data-title="Holochain Interview Part 1" aria-label="Play video: Holochain Interview Part 1"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/UICajpltv1Y/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">HOLOCHAIN</div><div class="video-title">INTERVIEW PART 1</div><div class="video-text">In-depth discussion on Holochain integration with the OASIS platform and decentralised data storage.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/SsNsEDPglos" title="Holochain Interview Part 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/SsNsEDPglos?autoplay=1" data-title="Holochain Interview Part 2" aria-label="Play video: Holochain Interview Part 2"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/SsNsEDPglos/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">HOLOCHAIN</div><div class="video-title">INTERVIEW PART 2</div><div class="video-text">Continues the conversation on Holochain, covering deeper technical aspects and the WEB 4 vision.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/a7CePybCoA8" title="AR World Explainer Preview" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/a7CePybCoA8?autoplay=1" data-title="AR World Explainer Preview" aria-label="Play video: AR World Explainer Preview"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/a7CePybCoA8/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OUR WORLD</div><div class="video-title">AR WORLD EXPLAINER PREVIEW</div><div class="video-text">Preview explainer of the Our World AR experience and the vision behind the platform.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/1n2Zf5XG9v0" title="Our World AR Geolocation Prototype" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/1n2Zf5XG9v0?autoplay=1" data-title="Our World AR Geolocation Prototype" aria-label="Play video: Our World AR Geolocation Prototype"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/1n2Zf5XG9v0/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OUR WORLD</div><div class="video-title">AR GEOLOCATION PROTOTYPE</div><div class="video-text">Early prototype footage of the Our World AR geolocation system in action.</div></div>
     </div>
     <div class="video-card">
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/SB97mvzJiRg" title="Founders Introduction to Our World" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="video-frame"><button type="button" class="video-facade" data-src="https://www.youtube-nocookie.com/embed/SB97mvzJiRg?autoplay=1" data-title="Founders Introduction to Our World" aria-label="Play video: Founders Introduction to Our World"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/SB97mvzJiRg/hqdefault.jpg"></button></div>
       <div class="video-info"><div class="video-kicker">OUR WORLD</div><div class="video-title">FOUNDERS INTRODUCTION</div><div class="video-text">The founders introduce Our World, the vision, the team and what they are building for the future.</div></div>
     </div>
   </div>
@@ -3411,6 +3416,19 @@ document.querySelectorAll('.nav-links a').forEach(a => {
 });
 </script>
 
+<script>
+document.addEventListener('click', function (event) {
+  var button = event.target.closest('.video-facade');
+  if (!button) return;
+  var player = document.createElement('iframe');
+  player.src = button.dataset.src;
+  player.title = button.dataset.title;
+  player.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+  player.allowFullscreen = true;
+  player.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
+  button.replaceWith(player);
+});
+</script>
 </body>
 </html>
 
